@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1793843980132,
+  "projectRoot": "/Users/dalgsiki/Developer/MoleUI",
+  "techStack": {
+    "languages": [],
+    "frameworks": [],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [],
+    "gitBranches": {
+      "defaultBranch": "master",
+      "branchingStrategy": null
+    }
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "App": {
+      "path": "App",
+      "purpose": "Application code",
+      "fileCount": 3,
+      "lastAccessed": 1793843980126,
+      "keyFiles": [
+        "Package.swift",
+        "build_app.sh"
+      ]
+    },
+    "Mole": {
+      "path": "Mole",
+      "purpose": null,
+      "fileCount": 34,
+      "lastAccessed": 1793843980126,
+      "keyFiles": [
+        "AGENTS.md",
+        "CONTRIBUTING.md",
+        "CONTRIBUTORS.svg",
+        "LICENSE",
+        "Makefile"
+      ]
+    },
+    "App/build": {
+      "path": "App/build",
+      "purpose": "Build output",
+      "fileCount": 0,
+      "lastAccessed": 1793843980127,
+      "keyFiles": []
+    }
+  },
+  "hotPaths": [],
+  "userDirectives": []
+}
